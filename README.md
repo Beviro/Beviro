@@ -42,7 +42,6 @@
 
   ## 🌐 Connect with Me
   <p>
-    <a href="https://github.com/C0dingKai" target="_blank"><img src="https://img.shields.io/badge/GitHub-%2361DAFB.svg?style=for-the-badge&logo=github&logoColor=white"/></a>&nbsp;
-    <a href="https://discord.gg/eYNSgAKuWb" target="_blank"><img src="https://img.shields.io/badge/Discord-%2361DAFB.svg?style=for-the-badge&logo=discord&logoColor=white"/></a>
+    <a href="https://github.com/Beviro" target="_blank"><img src="https://img.shields.io/badge/GitHub-%2361DAFB.svg?style=for-the-badge&logo=github&logoColor=white"/></a>&nbsp;
   </p>
 </div>
